@@ -1,0 +1,57 @@
+    body {
+      font-family: Arial, sans-serif;
+      background: #e8d7e8;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .calendar {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      overflow: hidden;
+      width: 350px;
+    }
+
+    .calendar-header {
+      background: #6f73f2;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .calendar-days {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      padding: 10px;
+      background: #f4f4f9;
+      font-weight: bold;
+    }
+
+    .calendar-dates {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      padding: 10px;
+    }
+
+    .calendar-dates div {
+      text-align: center;
+      padding: 15px 0;
+      border-radius: 6px;
+      transition: background 0.3s;
+      cursor: pointer;
+    }
+
+    .calendar-dates div:hover {
+      background: #ddd;
+    }
+
+    .today {
+      background: #6f73f2;
+      color: white;
+      font-weight: bold;
+    }
